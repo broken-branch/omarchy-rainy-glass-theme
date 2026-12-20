@@ -1,0 +1,38 @@
+# Rainy Glass: sampled from its background, a city at night through rainy glass.
+# Neutrals = wet night towers, accent = sunset ember smeared on the glass,
+# red = rooftop sign, yellow/green = street lamps, blue = dusk sky and the lone blue light.
+mode = "dark"
+
+accent = "#e08658"
+selection = "#4a332d"
+muted = "#8a7a73"
+
+background = "#151211"
+dark_background = "#0f0d0c"
+darker_background = "#0a0908"
+lighter_background = "#231d1b"
+
+foreground = "#dcd3ca"
+dark_foreground = "#a3978e"
+light_foreground = "#e6dfd7"
+bright_foreground = "#f5f0ea"
+
+# Window frames: sunset ember running into the rooftop sign's red; idle windows sink into the dusk.
+hyprland_active_border = "rgba(e08658ee) rgba(c23a40ee) 45deg"
+hyprland_inactive_border = "rgba(403b45aa)"
+
+red = "#dc4f52"
+yellow = "#d3b878"
+orange = "#d98a52"
+green = "#a2a46f"
+cyan = "#86aa9e"
+blue = "#8792cc"
+magenta = "#b585a6"
+brown = "#95694d"
+
+bright_red = "#ee7a76"
+bright_yellow = "#e8d49c"
+bright_green = "#bfc28c"
+bright_cyan = "#a8c8bd"
+bright_blue = "#a9b4e6"
+bright_magenta = "#d0a5c2"
