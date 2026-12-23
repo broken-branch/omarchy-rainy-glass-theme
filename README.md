@@ -1,5 +1,11 @@
 # Rainy Glass
 
+**This theme has a moving background.** Rain runs down the glass and traffic moves below in a short loop. It stops on battery or when you turn animations off.
+
+![Rainy Glass's background in motion](motion.gif)
+
+[The full video](backgrounds/loops/1-city-through-rain.mp4)
+
 An Omarchy theme sampled from a city seen through a rain-streaked window at
 night: wet towers for the dark tones, a sunset ember smeared on the glass for
 the accent, a rooftop sign's red, and the blue of dusk. It comes with that
@@ -29,7 +35,8 @@ omarchy theme remove rainy-glass
 |---|---|
 | `colors.toml` | The palette every app's colors are generated from |
 | `backgrounds/` | The background: a still, and in `loops/` the video Omarchy plays over it |
-| `preview.png` | The picture above |
+| `motion.gif` | The moving picture at the top, a small copy of the loop |
+| `preview.png` | The desktop picture above |
 
 ## The background
 
